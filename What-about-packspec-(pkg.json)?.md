@@ -33,7 +33,7 @@ To address some of those concerns:
   a packspec-compliant plugin manager will pull `library A` without its dependencies.
   There's a reason decentralized package management hasn't ever been a thing (save for [nix flakes](https://wiki.nixos.org/wiki/Flakes), which are experimental and have their own problems).
 
-- Concerns about an initial lack of luarocks adoption can be [(and have been)](https://github.com/nvim-neorocks/nurr) addressed by the fact that package maintainers and plugin authors don't need to be the same people.
+- Concerns about an initial lack of luarocks adoption can be [(and have been)](https://github.com/nvim-neorocks/nurr) addressed by the fact that package maintainers and plugin authors don't need to be the same entities.
 
 - Luarocks has the ability to build and package plugins. With this, we can [precompile binary rocks](https://github.com/nvim-neorocks/rocks-binaries) so you don't have to.
   This is out of scope for `pkg.json` and will require out-of-spec fields.
