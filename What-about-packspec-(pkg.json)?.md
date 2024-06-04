@@ -41,5 +41,5 @@ To address some of those concerns:
 - Luarocks is the status quo for Lua packages outside of the Neovim ecosystem. It actually has a pretty big head start.
 
 - Packspec is in Alpha and [incomplete](https://github.com/neovim/packspec?tab=readme-ov-file#todo).
-  - Its development [is slow (almost stale at the moment)](https://github.com/neovim/packspec/commits/main/).
+  - Its development [is slow (almost stale as of writing this)](https://github.com/neovim/packspec/commits/main/).
   - Its "What about Luarocks?" section is [outdated](https://github.com/luarocks/luarocks/issues/905).
