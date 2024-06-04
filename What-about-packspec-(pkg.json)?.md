@@ -30,7 +30,7 @@ To address some of those concerns:
   - `plugin X` depends on `library Y` and `library Y` has any dependencies
   - `library Y` does not contain a `pkg.json`
   
-  a packspec-compliant plugin manager will pull `library A` without its dependencies.
+  a packspec-compliant plugin manager will pull `library Y` without its dependencies.
   There's a reason decentralized package management hasn't ever been a thing (save for [nix flakes](https://wiki.nixos.org/wiki/Flakes), which are experimental and have their own problems).
 
 - Concerns about an initial lack of luarocks adoption can be [(and have been)](https://github.com/nvim-neorocks/nurr) addressed by the fact that package maintainers and plugin authors don't need to be the same entities.
