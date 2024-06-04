@@ -1,4 +1,4 @@
-Some Neovim users / plugin authors campaign against luarocks adoption, because they believe it will be made redudundant by [packspec/pkg.json](https://packspec.org/).
+Some Neovim users / plugin authors campaign against luarocks adoption, because they believe it will be made redundant by [packspec/pkg.json](https://packspec.org/).
 
 > [!TIP]
 >
