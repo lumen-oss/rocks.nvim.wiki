@@ -21,7 +21,7 @@ To address some of those concerns:
 
 ## Why do we prefer Luarocks?
 
-- Packspec's main "strength" is:
+- Packspec's main strength is:
 
 > LuaRocks is a "centralized" approach that requires active participation from many plugins. In contrast, `pkg.json` is a decentralized, "infectious" approach that is useful at the "leaf nodes": it only requires the consumer to provide a `pkg.json`, the upstream dependencies don't need to be "compliant" or participate in any way.
 
