@@ -41,7 +41,7 @@ To address some of those concerns:
 
 - Luarocks is a full-fledged package manager that [supports the coexistence of different versions of the same dependency](https://github.com/luarocks/luarocks/wiki/Using-LuaRocks#multiple-versions-using-the-luarocks-package-loader).
 
-- Luarocks is the status quo for Lua packages outside of the Neovim ecosystem. It actually has a pretty big head start (if you don't suffer from NIH syndrome).
+- Luarocks is the battle-tested status quo for Lua packages. It actually has a pretty big head start outside of the Neovim ecosystem (if you don't suffer from NIH syndrome).
 
 - Packspec is in Alpha and [incomplete](https://github.com/neovim/packspec?tab=readme-ov-file#todo).
   - Its development [is slow (almost stale as of writing this)](https://github.com/neovim/packspec/commits/main/).
