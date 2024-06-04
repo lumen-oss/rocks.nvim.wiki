@@ -50,3 +50,12 @@ To address some of those concerns:
 - Packspec is in Alpha and [incomplete](https://github.com/neovim/packspec?tab=readme-ov-file#todo).
   - Its development [is slow (almost stale as of writing this)](https://github.com/neovim/packspec/commits/main/).
   - Its "What about Luarocks?" section is [outdated](https://github.com/luarocks/luarocks/issues/905).
+
+- If packspec does end up being adopted by a lot of plugins,
+  rocks.nvim's modular architecture would make it easily extensible with a "rocks-pack.nvim" module,
+  giving you the best of both worlds.
+
+Some more benefits of Luarocks:
+
+- Reusable, custom build backends (e.g., [luarocks-build-rust-mlua](https://luarocks.org/modules/khvzak/luarocks-build-rust-mlua), which we use to build [toml-edit](https://luarocks.org/modules/neorg/toml-edit)).
+- Proper separation of SemVer releases and `dev`/`scm` rocks into their own manifests.
