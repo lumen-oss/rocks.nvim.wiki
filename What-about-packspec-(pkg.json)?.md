@@ -22,7 +22,7 @@ To address some of those concerns:
 
 > LuaRocks is a "centralized" approach that requires active participation from many plugins. In contrast, `pkg.json` is a decentralized, "infectious" approach that is useful at the "leaf nodes": it only requires the consumer to provide a `pkg.json`, the upstream dependencies don't need to be "compliant" or participate in any way.
 
-- This ends at transitive dependencies. If
+- This ends at transitive dependencies. For example, if
   
   - `plugin X` depends on `library Y` and `library Y` has any dependencies
   - `library Y` does not contain a `pkg.json`
