@@ -25,23 +25,25 @@ To address some of those concerns:
 
 > LuaRocks is a "centralized" approach that requires active participation from many plugins. In contrast, `pkg.json` is a decentralized, "infectious" approach that is useful at the "leaf nodes": it only requires the consumer to provide a `pkg.json`, the upstream dependencies don't need to be "compliant" or participate in any way.
 
-- This is half-baked, and ends at transitive dependencies. For example, if
+- This is quickly stops being the case with transitive dependencies. For example, if
   
   - `plugin X` depends on `library Y` and `library Y` has any dependencies
   - `library Y` does not contain a `pkg.json`
   
   a packspec-compliant plugin manager will pull `library Y` without its dependencies.
-  There's a reason decentralized package management hasn't ever been a thing (save for [nix flakes](https://wiki.nixos.org/wiki/Flakes), which are experimental and have their own problems).
+
+  Decentralized package management has seldom been successful due to technical problems with the approach (see all the most popular programming languages we use today).
 
 - Concerns about an initial lack of luarocks adoption can be [(and have been)](https://github.com/nvim-neorocks/nurr) addressed by the fact that package maintainers and plugin authors don't need to be the same entities.
 
 - Luarocks has the ability to build and package plugins. With this, we can [precompile binary rocks](https://github.com/nvim-neorocks/rocks-binaries) so you don't have to.
   This is out of scope for `pkg.json` and will require out-of-spec fields.
   
-
 - Luarocks is a full-fledged package manager that [supports the coexistence of different versions of the same dependency](https://github.com/luarocks/luarocks/wiki/Using-LuaRocks#multiple-versions-using-the-luarocks-package-loader).
 
-- Luarocks is the battle-tested status quo for Lua packages. It actually has a pretty big head start outside of the Neovim ecosystem (if you don't suffer from NIH syndrome).
+- Luarocks is the battle-tested status quo for Lua packages. It actually has a pretty big head start outside of the Neovim ecosystem, therefore trying to reinvent the wheel is not incentivized (see the [NIH syndrome](https://en.wikipedia.org/wiki/Not_invented_here) :p).
+
+- There are plethora of premade utility rocks on luarocks.org, which could greatly speed up the creation of plugins by relying on tested, existing code, instead of copy/pasting or relying on a hand-rolled implementation.
 
 - Packspec is in Alpha and [incomplete](https://github.com/neovim/packspec?tab=readme-ov-file#todo).
   - Its development [is slow (almost stale as of writing this)](https://github.com/neovim/packspec/commits/main/).
