@@ -18,7 +18,10 @@ To address some of those concerns:
   - Instead, we will soon be [bundling it with rocks.nvim](https://github.com/nvim-neorocks/rocks.nvim/pull/340).
   - You will only need to bootstrap a temporary installation, which currently works well on most UNIX-like systems.
 
-- Packspec's main strength is:
+
+## Why do we prefer Luarocks?
+
+- Packspec's main "strength" is:
 
 > LuaRocks is a "centralized" approach that requires active participation from many plugins. In contrast, `pkg.json` is a decentralized, "infectious" approach that is useful at the "leaf nodes": it only requires the consumer to provide a `pkg.json`, the upstream dependencies don't need to be "compliant" or participate in any way.
 
