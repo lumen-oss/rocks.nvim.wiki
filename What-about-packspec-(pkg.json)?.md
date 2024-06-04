@@ -24,6 +24,8 @@ To address some of those concerns:
 - Packspec's main strength is:
 
 > LuaRocks is a "centralized" approach that requires active participation from many plugins. In contrast, `pkg.json` is a decentralized, "infectious" approach that is useful at the "leaf nodes": it only requires the consumer to provide a `pkg.json`, the upstream dependencies don't need to be "compliant" or participate in any way.
+>
+> [packspec readme]
 
 - This quickly stops being the case with transitive dependencies. For example, if
   
@@ -34,7 +36,7 @@ To address some of those concerns:
 
   Decentralized package management has seldom been successful due to technical problems with the approach (see all the most popular programming languages we use today).
 
-- In fact, the claim that luarocks is completely centralized is a myth. It allows the configuration of `rocks_servers`, which can be anything from a remote server to a set of files on someone's filesystem.
+- In fact, the notion that luarocks is completely centralized is a myth. It allows the configuration of `rocks_servers`, which can be anything from a remote server to a set of files on someone's filesystem.
 
 - Concerns about an initial lack of luarocks adoption can be [(and have been)](https://github.com/nvim-neorocks/nurr) addressed by the fact that package maintainers and plugin authors don't need to be the same entities.
 
