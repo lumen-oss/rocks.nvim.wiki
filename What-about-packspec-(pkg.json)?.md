@@ -6,7 +6,7 @@ Some Neovim users / plugin authors campaign against luarocks adoption, because t
 
 To address some of those concerns:
 
-- `pkg.json` and luarocks adoption [are not mutually exclusive(https://github.com/nvim-neorocks/luarocks-tag-release/discussions/73#discussioncomment-6552899).
+- `pkg.json` and luarocks adoption [are not mutually exclusive](https://github.com/nvim-neorocks/luarocks-tag-release/discussions/73#discussioncomment-6552899).
 
 > I see packspec (or whatever "wild west half-baked dependencies declaration format") as merely a high-leverage, low-effort way to start formally connecting the existing web of vim/nvim dependencies. It doesn't preclude a luarocks approach at all, it simply formalizes what already exists--assuming it gets any traction.
 
