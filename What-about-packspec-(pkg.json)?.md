@@ -61,3 +61,6 @@ Some more benefits of Luarocks:
 
 - Reusable, custom build backends (e.g., [luarocks-build-rust-mlua](https://luarocks.org/modules/khvzak/luarocks-build-rust-mlua), which we use to build [toml-edit](https://luarocks.org/modules/neorg/toml-edit)).
 - Proper separation of SemVer releases and `dev`/`scm` rocks into their own manifests.
+- Separation of RockSpecs and source rocks on luarocks servers.
+  With packspec, a package manager must checkout all sources,
+  just to resolve all dependencies.
