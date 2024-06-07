@@ -15,8 +15,8 @@ To address some of those concerns:
 > If Nvim plugins can successfully use luarocks then `pkg.json` is redundant. `pkg.json` is only useful for ecosystems that don’t have centralized package management.
 
 - Luarocks will likely never be bundled with Neovim.
-  - Instead, we will soon be [bundling it with rocks.nvim](https://github.com/nvim-neorocks/rocks.nvim/pull/340).
-  - You will only need to bootstrap a temporary installation, which currently works well on most UNIX-like systems.
+  - Instead, we [bundle it with rocks.nvim](https://github.com/nvim-neorocks/rocks.nvim/pull/340).
+  - You only need to bootstrap a temporary installation, which currently works well on most UNIX-like systems.
 
 
 ## Why do we prefer Luarocks?
