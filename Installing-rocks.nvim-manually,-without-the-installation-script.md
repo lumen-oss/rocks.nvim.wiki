@@ -12,16 +12,22 @@ If are having issues with our installer, you can also install rocks.nvim manuall
 
 - An up-to-date Neovim nightly installation.
 - A [luarocks](https://github.com/luarocks/luarocks/wiki/Download) and a Lua 5.1 installation.
-- If you are **not** on one of the following architectures, a C++17 and Rust toolchain:
+- A C++17 and Rust toolchain, if you are **not** on one of the following architectures:
   - `linux-x86_64`
   - `macos-x86_64`
   - `macos-aarch64`
-  - `win32-x86_64` - Note that we are in the process of [ironing out issues with Windows support](https://github.com/nvim-neorocks/rocks.nvim/issues/166).
+  - `win32-x86_64`
 
 > [!IMPORTANT]
 >
 > It may be possible to install luarocks with your distribution's package manager,
-> but it may be outdated.
+> but it may be outdated and may be bundled with the wrong Lua version.
+> Make sure to install Lua 5.1 libraries.
+
+> [!TIP]
+>
+> For Windows, we provide [a scoop bucket](https://github.com/nvim-neorocks/rocks-scoop),
+> which unlike the main bucket, provides luarocks with Lua 5.1 libraries.
 
 
 ## Steps
