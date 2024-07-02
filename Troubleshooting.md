@@ -1,0 +1,1 @@
+How to debug rocks.nvim as a user ?
