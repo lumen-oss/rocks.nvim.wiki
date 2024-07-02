@@ -22,4 +22,4 @@ Some popular features of neovim plugin managers are not baked in rocks.nvim but 
 
 - plugin configuration is achieved https://github.com/nvim-neorocks/rocks-config.nvim
 - a fallback for plugin not on luarocks (yet) is https://github.com/nvim-neorocks/rocks-git.nvim that allows you to fetch the plugin from git directly
-- lazy-loading can be set up via https://github.com/nvim-neorocks/lz.n/
+- lazy-loading can be set up via https://github.com/nvim-neorocks/rocks-lazy.nvim
