@@ -3,7 +3,7 @@ rocks.nvim is a neovim plugin manager that handles the installation of dependenc
 
 It lets you replace this lazy.nvim example with
 
-```
+```lua
 {
   'foo/bar.nvim',
   dependencies = {
