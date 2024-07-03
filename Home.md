@@ -1,4 +1,4 @@
-rocks.nvim is a Neovim plugin manager inspired by Cargo that handles the installation of dependencies for you! 
+rocks.nvim is a Neovim plugin manager that handles the installation of dependencies for you! 
 
 It lets you replace this lazy.nvim example
 
