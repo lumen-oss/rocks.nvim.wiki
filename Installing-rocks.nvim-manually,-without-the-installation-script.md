@@ -32,20 +32,12 @@ If are having issues with our installer, you can also install rocks.nvim manuall
 
 ## Steps
 
-In Neovim, in cmd mode, confirm that your luarocks installation can be found on the `PATH`:
-
-```lua
-:lua =vim.fn.executable("luarocks")
--- should output 1
-```
-
 Copy the following to the beginning of your `init.lua`:
 
 ```lua
 -- Copied from installer.lua
 local rocks_config = {
     rocks_path = vim.fn.stdpath("data") .. "/rocks",
-    luarocks_binary = "luarocks",
 }
 
 vim.g.rocks_nvim = rocks_config
