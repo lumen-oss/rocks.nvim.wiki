@@ -1,23 +1,17 @@
 rocks.nvim is a Neovim plugin manager that handles the installation of dependencies for you! 
 
-It lets you replace this lazy.nvim example
+Instead of manually declaring plugins and their dependencies/build instructions,
+all you need to do is run the command `:Rocks install foo.nvim`.
 
-```lua
-{
-  'foo/bar.nvim',
-  dependencies = {
-    'nvim-lua/plenary.nvim',
-    'MunifTanjim/nui.nvim',
-  },
-  build = "make install" -- Post-install build step of the main plugin
-}
-```
+- See the [Why rocks.nvim?](https://github.com/nvim-neorocks/rocks.nvim?tab=readme-ov-file#grey_question-why-rocksnvim) section in the
+README.
 
-with `:Rocks install bar.nvim`.
+rocks.nvim relies on the Lua package manager luarocks. So instead of listing them in the README or in a spec file in the repository,
+plugin dependencies and build instructions must be specified in [a Rockspec](https://github.com/luarocks/luarocks/wiki/Rockspec-format)
+on luarocks.org.
 
-This has the advantage that if bar.nvim changes its dependencies or build instructions in future releases, you don't have to update your configuration anymore.
-
-rocks.nvim relies on the Lua package manager luarocks. So instead of listing them in the README, plugin dependencies must be specified on luarocks.org. The benefit is it has to be done only once instead of "number of users" and can vary depending on versions.
+The benefit compared to the manual approach is it has to be done only once instead of `<number of users>` and can vary depending on versions and platforms.
+For a comparison with decentralised automated approaches, like packspec, see [this article](https://github.com/nvim-neorocks/rocks.nvim/wiki/What-about-packspec-(pkg.json)%3F).
 
 Since version 11, lazy.nvim has some basic luarocks support (which is awesome 🚀🌒). However, it still prefers its own specification, treating luarocks packages as separate entities.
 
