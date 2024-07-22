@@ -41,7 +41,8 @@ To address some of those concerns:
 - Concerns about an initial lack of luarocks adoption can be [(and have been)](https://github.com/nvim-neorocks/nurr) addressed by the fact that package maintainers and plugin authors don't need to be the same entities.
 
 - Luarocks has the ability to build and package plugins. With this, we can [precompile binary rocks](https://github.com/nvim-neorocks/rocks-binaries) so you don't have to.
-  This is out of scope for `pkg.json` and will require out-of-spec fields.
+  This is out of scope for `pkg.json` and would require out-of-spec fields or [alternate specs](https://lazy.folke.io/packages#lazy),
+  which is not scalable to other plugin managers (see [EEE](https://en.wikipedia.org/wiki/Embrace,_extend,_and_extinguish#:~:text=%22Embrace%2C%20extend%2C%20and%20extinguish,extending%20those%20standards%20with%20proprietary)).
   
 - Luarocks is a full-fledged package manager that [supports the coexistence of different versions of the same dependency](https://github.com/luarocks/luarocks/wiki/Using-LuaRocks#multiple-versions-using-the-luarocks-package-loader).
 
