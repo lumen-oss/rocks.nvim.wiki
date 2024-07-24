@@ -11,7 +11,7 @@ If are having issues with our installer, you can also install rocks.nvim manuall
 ## Prerequisites
 
 - An up-to-date Neovim nightly installation.
-- A [luarocks](https://github.com/luarocks/luarocks/wiki/Download) and a Lua 5.1 installation.
+- An up-to-date [luarocks](https://github.com/luarocks/luarocks/wiki/Download) and a Lua 5.1 installation.
 - A C++17 and Rust toolchain, if you are **not** on one of the following architectures:
   - `linux-x86_64`
   - `macos-x86_64`
