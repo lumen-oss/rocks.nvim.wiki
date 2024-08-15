@@ -28,6 +28,9 @@ If are having issues with our installer, you can also install rocks.nvim manuall
 >
 > For Windows, we provide [a scoop bucket](https://github.com/nvim-neorocks/rocks-scoop),
 > which unlike the main bucket, provides luarocks with Lua 5.1 libraries.
+>
+> If you get `ENOENT: no such file or directory` errors, you may need to add
+> `luarocks_binary = "luarocks.bat"` to the `rocks_config` table below.
 
 
 ## Steps
