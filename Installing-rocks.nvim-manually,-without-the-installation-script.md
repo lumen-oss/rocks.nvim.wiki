@@ -75,5 +75,5 @@ Note down the path.
 Install rocks.nvim, substituting `<rocks_path>` for the path that was output in the previous step.
 
 ```bash
-luarocks --lua-version=5.1 --tree <rocks_path> --server='https://nvim-neorocks.github.io/rocks-binaries/' install rocks.nvim
+luarocks --lua-version=5.1 --tree <rocks_path> --server='https://lux.lumen-labs.org/rocks-binaries/' install rocks.nvim
 ```
